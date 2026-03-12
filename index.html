@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Piazze della Sicilia</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#home" class="brand" data-page-link="home">Piazze della Sicilia</a>
+      <nav class="nav">
+        <a href="#home" class="active" data-page-link="home">Home</a>
+        <a href="#piazze" data-page-link="piazze">Piazze</a>
+        <a href="#istituzioni" data-page-link="istituzioni">Istituzioni</a>
+        <a href="#info" data-page-link="info">Info</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="page active">
+      <div class="hero home-hero">
+        <div class="container hero-content">
+          <span class="eyebrow">Archivio informativo</span>
+          <h1>Piazze della Sicilia</h1>
+          <p>
+            Un archivio dedicato alle piazze principali dei capoluoghi di provincia della Sicilia,
+            osservate come spazi urbani centrali, rappresentativi e connessi alla presenza di istituzioni
+            civili, religiose e amministrative.
+          </p>
+          <div class="hero-actions">
+            <a href="#piazze" class="btn btn-primary" data-page-link="piazze">Consulta le piazze</a>
+            <a href="#info" class="btn btn-secondary" data-page-link="info">Leggi il progetto</a>
+          </div>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Un archivio sulle piazze come spazi centrali della città</h2>
+              <p>
+                Il progetto raccoglie una selezione di piazze dei capoluoghi siciliani e organizza le informazioni
+                in modo chiaro, coerente e confrontabile. L’obiettivo è leggere la piazza non come semplice luogo
+                di passaggio, ma come centro urbano riconoscibile, spazio pubblico di riferimento e luogo della memoria collettiva.
+              </p>
+            </div>
+          </div>
+
+          <div class="home-intro-grid">
+            <article class="panel">
+              <h3>Tema del progetto</h3>
+              <p>
+                Il progetto consiste nella costruzione di una struttura informativa dedicata alle piazze principali
+                dei capoluoghi di provincia della Sicilia. Ogni piazza è considerata come unità autonoma di analisi
+                e rappresenta l’elemento centrale dell’archivio.
+              </p>
+              <p>
+                Le schede sono pensate per mostrare il ruolo urbano della piazza, la sua funzione istituzionale,
+                la presenza di edifici significativi e l’uso collettivo dello spazio nel presente.
+              </p>
+            </article>
+
+            <article class="panel">
+              <h3>Criterio di selezione</h3>
+              <div class="feature-list compact-list">
+                <div class="feature">
+                  <strong>Centralità urbana</strong>
+                  <span>La piazza deve occupare un ruolo centrale e riconoscibile nella città.</span>
+                </div>
+                <div class="feature">
+                  <strong>Edifici istituzionali</strong>
+                  <span>Municipio, Cattedrale, Prefettura o altri edifici civili e religiosi rilevanti.</span>
+                </div>
+                <div class="feature">
+                  <strong>Ruolo rappresentativo</strong>
+                  <span>Lo spazio deve avere valore simbolico, civico e collettivo.</span>
+                </div>
+                <div class="feature">
+                  <strong>Una piazza per ogni capoluogo</strong>
+                  <span>Per ogni provincia siciliana è stata selezionata una sola piazza.</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Anteprima delle piazze selezionate</h2>
+            </div>
+          </div>
+          <div class="grid preview-grid" id="home-preview-grid"></div>
+        </div>
+      </section>
+    </section>
+
+    <section id="piazze" class="page">
+      <div class="hero hero-small piazze-hero">
+        <div class="container hero-content">
+          <span class="eyebrow">Pagina lista piazze</span>
+          <h1>Le piazze dei capoluoghi siciliani</h1>
+          <p>
+            Ogni piazza è stata selezionata in base al ruolo istituzionale,
+            alla centralità urbana e alla funzione rappresentativa.
+          </p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Catalogo delle piazze</h2>
+              <p>
+                Il catalogo raccoglie le piazze principali dei capoluoghi di provincia della Sicilia,
+                selezionate per il loro ruolo urbano, istituzionale e rappresentativo. Ogni scheda
+                presenta una piazza attraverso immagine, localizzazione e informazioni sul suo
+                significato storico e sulla funzione che svolge all’interno della città.
+              </p>
+            </div>
+          </div>
+
+          <div id="piazze-grid" class="grid squares-grid"></div>
+        </div>
+      </section>
+
+      <section class="section alt" id="dettaglio-piazza">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2 id="detail-title">Piazza Duomo</h2>
+              <p id="detail-subtitle">Scheda di approfondimento della piazza selezionata.</p>
+            </div>
+          </div>
+
+          <div class="detail-layout">
+            <article class="panel">
+              <div class="card-media detail-media">
+                <img id="detail-image" src="immagini/Piazza Duomo CT card.jpg" alt="Piazza selezionata" />
+              </div>
+
+              <div class="meta-grid" id="detail-meta"></div>
+
+              <div class="detail-block">
+                <h3>Descrizione generale</h3>
+                <p id="detail-description"></p>
+              </div>
+
+              <div class="detail-block">
+                <h3>Storia</h3>
+                <p id="detail-history"></p>
+              </div>
+            </article>
+
+            <aside class="panel">
+              <div class="detail-block">
+                <h3>Istituzioni presenti</h3>
+                <div class="feature-list" id="detail-istituzioni"></div>
+              </div>
+
+              <div class="detail-block">
+                <h3>Funzione attuale</h3>
+                <div class="feature-list" id="detail-funzioni"></div>
+              </div>
+
+              <div class="detail-block">
+                <h3>Elementi architettonici rilevanti</h3>
+                <div class="feature-list" id="detail-elementi"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section id="istituzioni" class="page">
+      <div class="hero hero-small istituzioni-hero">
+        <div class="container hero-content">
+          <span class="eyebrow">Lettura istituzionale</span>
+          <h1>Istituzioni</h1>
+          <p>
+            Le piazze selezionate sono state individuate in relazione alla presenza di edifici civili,
+            religiosi o amministrativi che ne rafforzano il valore simbolico e il ruolo urbano.
+          </p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Relazione tra piazze e istituzioni</h2>
+              <p>
+                Le piazze vengono raggruppate secondo il tipo di istituzione o funzione
+                prevalente che caratterizza lo spazio pubblico.
+              </p>
+            </div>
+          </div>
+
+          <div class="grid institution-grid" id="istituzioni-grid"></div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="panel">
+            <h3>Perché la dimensione istituzionale è centrale</h3>
+            <p>
+              Il progetto considera la piazza come spazio pubblico di riferimento, capace di rappresentare
+              la città grazie alla presenza di edifici che esprimono potere civile, valore religioso o funzione amministrativa.
+              La vicinanza tra spazio aperto e istituzioni rende queste piazze luoghi di cerimonie, eventi pubblici,
+              attraversamenti quotidiani e memoria collettiva.
+            </p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section id="info" class="page">
+      <div class="hero hero-xsmall info-hero">
+        <div class="container hero-content">
+          <span class="eyebrow">Presentazione progetto</span>
+          <h1>Info</h1>
+          <p>
+          Ogni piazza rappresenta l’unità informativa principale dell’archivio e costituisce il punto di partenza per l’organizzazione e la consultazione dei contenuti del sito.
+          </p>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <h2>Contenuto principale del sito</h2>
+              <p>
+                Il contenuto principale è la scheda della piazza. Il sito non è organizzato per città,
+                ma per piazze: ogni piazza è l’oggetto informativo centrale dell’archivio.
+              </p>
+            </div>
+          </div>
+
+          <div class="info-boxes">
+            <div class="info-box">
+              <h4>Contenuto principale</h4>
+              <p>Scheda della piazza con dati identificativi, descrizione, storia, istituzioni e funzione attuale.</p>
+            </div>
+            <div class="info-box">
+              <h4>Contenuti secondari</h4>
+              <p>Nome, provincia, comune, ruolo urbano, edifici principali, eventi pubblici, origine e trasformazioni.</p>
+            </div>
+            <div class="info-box">
+              <h4>Struttura delle schede</h4>
+              <p>Intestazione, descrizione generale, storia, istituzioni presenti, funzione attuale ed elementi architettonici rilevanti.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <div class="detail-layout">
+            <article class="panel">
+              <h3>Cosa non rientra nel progetto</h3>
+              <div class="feature-list compact-list" id="esclusioni-list"></div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">piazzedellasicilia.com</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
